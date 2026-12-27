@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="smd-app banner" width="100%" />
+</p>
+
+![built with: Python and FastAPI](https://img.shields.io/badge/built%20with-Python%20and%20FastAPI-F97316?style=flat&labelColor=FFF3E6&color=F97316)
+
 # smd-app
 
 Personal finance ledger for the command line: balances, spending and monthly reports from a CSV file.

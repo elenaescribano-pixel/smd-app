@@ -41,3 +41,48 @@ td {
 .ok {
   color: #1b5e20;
 }
+
+/* Portfolio theme: warm cream canvas with a subtle tangerine signature. */
+:root {
+  --portfolio-cream: #fffbf5;
+  --portfolio-peach: #fff3e6;
+  --portfolio-border: #f3e8dc;
+  --portfolio-ink: #231f20;
+  --portfolio-orange: #f97316;
+}
+
+body {
+  background: var(--portfolio-cream);
+  color: var(--portfolio-ink);
+}
+
+h1 {
+  border-left: 6px solid var(--portfolio-orange);
+  padding-left: 0.6rem;
+  border-radius: 3px;
+}
+
+section {
+  background: var(--portfolio-peach);
+  border: 1px solid var(--portfolio-border);
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+th,
+td {
+  border-bottom-color: var(--portfolio-border);
+}
+
+input,
+button {
+  border-radius: 14px;
+}
+
+button {
+  background: var(--portfolio-orange);
+  border: 1px solid var(--portfolio-orange);
+  color: #fff;
+  padding: 0.35rem 0.9rem;
+}
